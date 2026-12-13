@@ -2412,6 +2412,31 @@
     .mb-5 {
       margin-bottom: var(--space-xl);
     }
+
+    .projectLiveButton {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin-top: var(--space-md);
+      padding: 12px 24px;
+      background: var(--accent-gradient);
+      color: #ffffff;
+      font-weight: 600;
+      font-size: 0.95rem;
+      border-radius: var(--radius-sm);
+      transition: all var(--transition-fast) var(--ease-out);
+    }
+
+    .projectLiveButton:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-accent);
+    }
+
+    .projectLiveButton:focus-visible {
+      outline: 2px solid var(--accent-primary);
+      outline-offset: 4px;
+    }
   </style>
 </head>
 
@@ -2709,9 +2734,11 @@
       <div class="projectsGrid">
         <div class="projectCard">
           <div class="projectImageWrapper">
-            <img
+            <!-- <img
               src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='220'%3E%3Crect width='600' height='220' fill='%2313193d'/%3E%3Ctext x='50%25' y='50%25' font-family='Inter, sans-serif' font-size='16' fill='%234fc3f7' text-anchor='middle' dy='.3em'%3EMarketplace%20Workflows%3C/text%3E%3C/svg%3E"
-              alt="Marketplace Workflows" class="projectImage">
+              alt="Marketplace Workflows" class="projectImage"> -->
+            <img src="/public/images/profile/gocart-ecommerce-thumbnail.webp" alt="Marketplace Workflows"
+              class="projectImage">
             <div class="projectImageOverlay">
               <span>Next.js</span>
               <span>PostgreSQL</span>
@@ -2758,14 +2785,20 @@
               <span class="techTag">Inngest</span>
               <span class="techTag">ImageKit</span>
             </div>
+            <a href="https://gocart.harshap.dev/" class="projectLiveButton" target="_blank" rel="noopener noreferrer">
+              <i class="fas fa-external-link-alt"></i>
+              View Live Project
+            </a>
           </div>
         </div>
 
         <div class="projectCard">
           <div class="projectImageWrapper">
-            <img
+            <!-- <img
               src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='220'%3E%3Crect width='600' height='220' fill='%2313193d'/%3E%3Ctext x='50%25' y='50%25' font-family='Inter, sans-serif' font-size='16' fill='%234fc3f7' text-anchor='middle' dy='.3em'%3EResume%20Editor%20with%20Live%20Preview%3C/text%3E%3C/svg%3E"
-              alt="Resume Editor with Live Preview" class="projectImage">
+              alt="Resume Editor with Live Preview" class="projectImage"> -->
+            <img src="/public/images/profile/ai-resume-builder-thumbnail.webp" alt="Resume Editor with Live Preview"
+              class="projectImage">
             <div class="projectImageOverlay">
               <span>MERN Stack</span>
               <span>Gemini AI</span>
@@ -2812,14 +2845,20 @@
               <span class="techTag">Tailwind CSS</span>
               <span class="techTag">REST APIs</span>
             </div>
+            <a href="https://resume.harshap.dev/" class="projectLiveButton" target="_blank" rel="noopener noreferrer">
+              <i class="fas fa-external-link-alt"></i>
+              View Live Project
+            </a>
           </div>
         </div>
 
         <div class="projectCard">
           <div class="projectImageWrapper">
-            <img
+            <!-- <img
               src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='220'%3E%3Crect width='600' height='220' fill='%2313193d'/%3E%3Ctext x='50%25' y='50%25' font-family='Inter, sans-serif' font-size='16' fill='%234fc3f7' text-anchor='middle' dy='.3em'%3EPhoto%20%26amp%3B%20Video%20Library%3C/text%3E%3C/svg%3E"
-              alt="Photo &amp; Video Library" class="projectImage">
+              alt="Photo &amp; Video Library" class="projectImage"> -->
+            <img src="/public/images/profile/myphotos-cloud-media-thumbnail.webp" alt="Photo &amp; Video Library"
+              class="projectImage">
             <div class="projectImageOverlay">
               <span>MERN Stack</span>
               <span>ImageKit</span>
@@ -2863,6 +2902,11 @@
               <span class="techTag">AI Photo Search</span>
               <span class="techTag">REST APIs</span>
             </div>
+            <a href="https://myphotos-gs.vercel.app/" class="projectLiveButton" target="_blank"
+              rel="noopener noreferrer">
+              <i class="fas fa-external-link-alt"></i>
+              View Live Project
+            </a>
           </div>
         </div>
       </div>
